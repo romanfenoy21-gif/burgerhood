@@ -24,6 +24,7 @@
   .bar button.on { border-color: #f5a623; color: #f5a623; }
   .bar .sep { width: 12px; }
 
+
   #ticket {
     width: var(--w); max-width: 100%; margin: 16px auto; padding: 4mm 3mm 8mm;
     background: #fff; font-size: 13px; line-height: 1.3; word-wrap: break-word; overflow-wrap: anywhere;
@@ -64,6 +65,7 @@
   <button id="w80" onclick="setW(80)">80 mm</button>
   <button id="w58" onclick="setW(58)">58 mm</button>
 </div>
+
 
 <div id="ticket"></div>
 
@@ -246,6 +248,7 @@ function render() {
   t.appendChild(el('hr'));
   t.appendChild(el('div', 'c big', 'PAGA: ' + d.pago.toUpperCase()));
   t.appendChild(el('div', 'c', d.items.length + (d.items.length === 1 ? ' producto' : ' productos')));
+
 
   document.title = 'Ticket ' + (n ? '#' + n + ' ' : '') + d.nombre;
 }

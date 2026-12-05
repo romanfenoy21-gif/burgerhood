@@ -8,5 +8,6 @@ window.BH_CODES = [
   'Tamaño: Simple', 'Tamaño: Doble', 'Tamaño: Triple',
   'Dip: Cheddar', 'Dip: Mil Islas', 'Dip: Barbacoa', 'Dip: Alioli', 'Dip: Sin salsa',
   'Salsa burger: Cheddar', 'Salsa burger: Mil Islas', 'Salsa burger: Barbacoa', 'Salsa burger: Alioli', 'Salsa burger: Sin salsa',
-  'Carne + Cheddar x2', 'Provoleta', 'Bacon', 'Huevo', 'Cebolla caramelizada'
+  'Carne + Cheddar x2', 'Provoleta', 'Bacon', 'Huevo', 'Cebolla caramelizada',
+  'Coca-Cola 500 ml'
 ];
